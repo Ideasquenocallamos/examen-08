@@ -2,11 +2,11 @@
 import 'dotenv/config';
 
 export default {
-  HOST: process.env.DB_HOST,
-  USER: process.env.DB_USER,
-  PASSWORD: process.env.DB_PASSWORD,
-  DB: process.env.DB_NAME,
-  PORT: process.env.DB_PORT, // <--- ESTO ES CRÍTICO
+  HOST: process.env.MYSQLHOST,
+  USER: process.env.MYSQLUSER,
+  PASSWORD: process.env.MYSQLPASSWORD,
+  DB: process.env.MYSQLDATABASE,
+  PORT: process.env.MYSQLPORT, // <--- ESTO ES CRÍTICO
   dialect: "mysql",
   pool: {
     max: 5,
